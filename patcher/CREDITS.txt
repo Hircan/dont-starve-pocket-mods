@@ -1,0 +1,19 @@
+﻿출처와 저작자 (Credits)
+=======================
+
+모드 묶음(mods/DS_Mobile_Mods.zip)에 든 모드는 모두 이 프로젝트에서 포켓 에디션용으로 새로 만든 것입니다.
+- Craft Helper, Geometric Place, Health Bar, Inventory Drop, Map Travel, Pause Position,
+  Pocket Fixes, Quick Everything, Quick Swap, Show Me Pocket
+
+게임 안 기본 모드
+- Damage Indicators, s1m13 / Don't Starve Modding, MIT License (LICENSE 파일 포함)
+
+다른 제작자의 PC 모드를 옮긴 것은 이 배포물에 들어 있지 않습니다.
+
+게임
+- Don't Starve: Pocket Edition (c) Klei Entertainment. 이 패처에는 게임 파일이 들어 있지 않으며,
+  사용자가 가진 정품의 정해진 위치만 사용자 PC에서 고칩니다. Klei와 무관한 비공식 도구입니다.
+
+받아 쓰는 도구 (배포물에 포함하지 않음, 처음 실행 시 공식 사이트에서 받음)
+- Node.js (MIT), Eclipse Temurin (GPLv2 + Classpath Exception), Android SDK build-tools·platform-tools (Google),
+  smali/baksmali (BSD 3-Clause), ANTLR, StringTemplate, JCommander, Guava

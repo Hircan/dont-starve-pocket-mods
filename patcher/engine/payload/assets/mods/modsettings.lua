@@ -1,0 +1,2 @@
+-- Mods are enabled/disabled using the mobile management screen.
+-- Diagnostic mods are not force-enabled.

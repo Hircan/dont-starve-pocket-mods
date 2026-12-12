@@ -1,0 +1,7 @@
+dist/
+patcher/tools/
+patcher/work/
+patcher/keys/
+patcher/original-apks/
+*.apk
+*.p12
