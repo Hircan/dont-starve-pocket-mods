@@ -20,8 +20,3 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
----
-This license covers the mods in mods/, the patcher in patcher/ and the scripts
-in this repository. It does not cover Don't Starve: Pocket Edition or any Klei
-Entertainment content, and patcher/engine/payload/assets/mods/damage_indicators
-keeps its own MIT license (see its LICENSE file).

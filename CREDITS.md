@@ -1,6 +1,8 @@
 # 출처와 저작자
 
 ## 이 저장소의 모드
+[MIT 라이선스](LICENSE)는 mods/, patcher/, scripts/ 에 적용됩니다. 게임과 Klei 콘텐츠에는 적용되지 않으며, Damage Indicators는 자체 MIT 라이선스를 따릅니다.
+
 모두 이 프로젝트에서 포켓 에디션(API 6)용으로 새로 만든 것입니다.
 Craft Helper, Geometric Place, Health Bar, Inventory Drop, Map Travel, Pause Position,
 Pocket Fixes, Quick Everything, Quick Swap, Show Me Pocket
